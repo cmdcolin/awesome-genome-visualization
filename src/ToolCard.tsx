@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import type { Tool } from './store'
 import Link from './Link'
 import ToolFigure from './ToolFigure'
@@ -67,11 +68,18 @@ export default function ToolCard({ tool }: { tool: Tool }) {
         {pub ? (
           <p className={styles.metadata}>
             Publication:{' '}
-            {pub.doi ? <Link href={doiUrl(pub.doi)}>(doi link)</Link> : null}{' '}
-            {pub.year !== undefined ? ` (${pub.year})` : null}
-            {pub.citations === undefined
-              ? null
-              : ` (# citations ${pub.citations})`}
+            {[
+              pub.doi ? <Link href={doiUrl(pub.doi)}>DOI</Link> : null,
+              pub.year,
+              pub.citations === undefined ? null : `${pub.citations} citations`,
+            ]
+              .filter(part => part !== null && part !== undefined)
+              .map((part, index) => (
+                <Fragment key={index}>
+                  {index > 0 && ' · '}
+                  {part}
+                </Fragment>
+              ))}
           </p>
         ) : null}
         {contentTags.length ? (
@@ -98,10 +106,13 @@ export default function ToolCard({ tool }: { tool: Tool }) {
         ) : null}
         {github !== undefined ? (
           <p className={styles.metadata}>
-            Github: <Link href={github}>{github}</Link>
+            Github:{' '}
+            <Link href={github}>
+              {github.replace(/^https?:\/\/github\.com\/|\/$/g, '')}
+            </Link>
             {github_stars === undefined
               ? null
-              : ` (${github_stars.toLocaleString()} stars)`}
+              : ` · ${github_stars.toLocaleString()} stars`}
           </p>
         ) : null}
       </div>

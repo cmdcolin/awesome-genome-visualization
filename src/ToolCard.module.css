@@ -59,3 +59,7 @@
   font-weight: 400;
   vertical-align: middle;
 }
+
+.content a:not(:hover, :focus-visible) {
+  text-decoration: none;
+}
