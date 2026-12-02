@@ -786,7 +786,7 @@ feasible.
 - [pgv (graph tool)](https://w-gao.github.io/pgv/)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pgv2.png)
 - [sequence tube map](https://github.com/vgteam/sequenceTubeMap) (See also
-  https://github.com/cmdcolin/sequenceTubeMap, a fork with modernizations)
+  https://github.com/cmdcolin/haplotubemap, a fork with modernizations)
   [(pub)](https://doi.org/10.1093/bioinformatics/btz597)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/sequence_tube_map.png)
 - [SGTK (scaffold graph toolkit)](https://olga24912.github.io/SGTK/)
