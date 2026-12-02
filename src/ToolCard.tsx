@@ -89,9 +89,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
           ))}
         </p>
         {note !== undefined ? (
-          <div>
-            <Note>{'Note: ' + note}</Note>
-          </div>
+          <Note className={styles.metadata}>{'Note: ' + note}</Note>
         ) : null}
         {twitter !== undefined ? (
           <p className={styles.metadata}>

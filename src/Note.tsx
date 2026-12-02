@@ -18,7 +18,13 @@ function trimUrl(url: string) {
   return url.slice(0, end)
 }
 
-export default function Note({ children }: { children: string }) {
+export default function Note({
+  children,
+  className,
+}: {
+  children: string
+  className?: string
+}) {
   const parts: React.ReactNode[] = []
   let cursor = 0
   for (const match of children.matchAll(tokens)) {
@@ -39,5 +45,5 @@ export default function Note({ children }: { children: string }) {
     }
   }
   parts.push(children.slice(cursor))
-  return <p>{parts}</p>
+  return <p className={className}>{parts}</p>
 }
