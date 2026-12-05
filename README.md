@@ -729,10 +729,6 @@ feasible.
   https://github.com/asl/BandageNG)
   [(pub)](https://doi.org/10.1093/bioinformatics/btv383)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandage.png)
-- [panbandage](https://github.com/GMOD/panbandage) (Bandage-style GFA viewer in
-  the browser. Highlights walks and reads one region at a time from a
-  whole-genome pangenome. Demo https://jbrowse.org/demos/bandagejs/)
-  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandagejs.png)
 - [ctag](https://github.com/AbeelLab/ctag) (The AbeelLab/ctag repo was deleted.
   See also hygene https://github.com/ProgrammingLife2017/hygene)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/ctag.png)
@@ -770,6 +766,10 @@ feasible.
   https://odgi.readthedocs.io/en/latest/rst/tutorials/injecting_gene_arrows.html)
   [(pub)](https://doi.org/10.1101/2021.11.10.467921)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/odgi.png)
+- [panbandage](https://github.com/GMOD/panbandage) (Bandage-style GFA viewer in
+  the browser. Highlights walks and reads one region at a time from a
+  whole-genome pangenome. Demo https://jbrowse.org/demos/bandagejs/)
+  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandagejs.png)
 - [panGraphViewer](https://github.com/TF-Chan-Lab/panGraphViewer)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pangraphviewer.jpg)
 - [PangyPlot](https://github.com/strug-hub/pangyplot)
