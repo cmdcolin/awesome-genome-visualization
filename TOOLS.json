@@ -2524,7 +2524,7 @@
       "width": 1594,
       "height": 422,
       "github_stars": 232,
-      "note": "See also https://github.com/cmdcolin/haplotubemap, a fork with modernizations"
+      "note": "See also https://github.com/cmdcolin/pantubemap, a fork with modernizations"
     },
     {
       "tags": ["data:MSA", "ui:Terminal", "platform:CLI", "stack:Shell"],
@@ -10132,7 +10132,7 @@
       "github_stars": 9
     },
     {
-      "name": "BandageJS",
+      "name": "panbandage",
       "tags": [
         "data:Genome graph",
         "data:Pangenome",
@@ -10142,7 +10142,7 @@
         "license:GPL-3.0"
       ],
       "img": "bandagejs.png",
-      "url": "https://github.com/GMOD/BandageJS",
+      "url": "https://github.com/GMOD/panbandage",
       "note": "Bandage-style GFA viewer in the browser. Highlights walks and reads one region at a time from a whole-genome pangenome. Demo https://jbrowse.org/demos/bandagejs/",
       "width": 1400,
       "height": 800,
@@ -10607,7 +10607,7 @@
       "img": "gfaidx_viz.png",
       "github": "https://github.com/fawaz-dabbaghieh/gfaidx-viz",
       "url": "https://fawaz-dabbaghieh.github.io/gfaidx-viz/",
-      "note": "Fork of BandageJS https://github.com/GMOD/BandageJS that views subgraphs and haplotype paths of human pangenome GFA graphs pre-indexed with gfaidx https://github.com/fawaz-dabbaghieh/gfaidx",
+      "note": "Fork of panbandage https://github.com/GMOD/panbandage that views subgraphs and haplotype paths of human pangenome GFA graphs pre-indexed with gfaidx https://github.com/fawaz-dabbaghieh/gfaidx",
       "pub": {
         "doi": "10.64898/2026.11.15.766357",
         "year": 2026,

@@ -729,7 +729,7 @@ feasible.
   https://github.com/asl/BandageNG)
   [(pub)](https://doi.org/10.1093/bioinformatics/btv383)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandage.png)
-- [BandageJS](https://github.com/GMOD/BandageJS) (Bandage-style GFA viewer in
+- [panbandage](https://github.com/GMOD/panbandage) (Bandage-style GFA viewer in
   the browser. Highlights walks and reads one region at a time from a
   whole-genome pangenome. Demo https://jbrowse.org/demos/bandagejs/)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandagejs.png)
@@ -740,8 +740,8 @@ feasible.
   annotations on graph https://www.youtube.com/watch?v=A-HnKXIrJl4)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/gfaestus.png)
 - [gfaidx-viz](https://fawaz-dabbaghieh.github.io/gfaidx-viz/) (Fork of
-  BandageJS https://github.com/GMOD/BandageJS that views subgraphs and haplotype
-  paths of human pangenome GFA graphs pre-indexed with gfaidx
+  panbandage https://github.com/GMOD/panbandage that views subgraphs and
+  haplotype paths of human pangenome GFA graphs pre-indexed with gfaidx
   https://github.com/fawaz-dabbaghieh/gfaidx)
   [(pub)](https://doi.org/10.64898/2026.11.15.766357)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/gfaidx_viz.png)
@@ -786,7 +786,7 @@ feasible.
 - [pgv (graph tool)](https://w-gao.github.io/pgv/)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pgv2.png)
 - [sequence tube map](https://github.com/vgteam/sequenceTubeMap) (See also
-  https://github.com/cmdcolin/haplotubemap, a fork with modernizations)
+  https://github.com/cmdcolin/pantubemap, a fork with modernizations)
   [(pub)](https://doi.org/10.1093/bioinformatics/btz597)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/sequence_tube_map.png)
 - [SGTK (scaffold graph toolkit)](https://olga24912.github.io/SGTK/)
