@@ -26,7 +26,7 @@ these, they can hamper your learning if you become overly reliant on them) make
 this much easier! But also consider making your visualization code re-usable for
 the wider community! And feel free to send PRs for more tools!
 
-Finally, at least 69% (400/578) tools in this list have written publications for
+Finally, at least 69% (404/582) tools in this list have written publications for
 their tools. They went through the effort to write it up, cite these tools!!
 
 New rule: 2026-10-11 I will no longer be accepting tools without source
@@ -673,6 +673,13 @@ feasible.
 - [OMA local synteny browser](https://omabrowser.org/oma/synteny/ADH1A_HUMAN/)
   [(pub)](https://doi.org/10.1093/nar/gkaa1007)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/oma.png)
+- [pangene](https://github.com/lh3/pangene) (Builds a pangenome gene graph from
+  miniprot alignments of one protein set to many genomes. Its viewer, served by
+  gfatools gfa-server, draws each distinct gene order around chosen genes as a
+  row with its haplotype count; public instance for 472 human assemblies at
+  https://pangene.bioinweb.org)
+  [(pub)](https://doi.org/10.48550/arXiv.2402.16185)
+  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pangene.png)
 - [PSAT](http://www.nwrce.org/psat)
   [(pub)](https://doi.org/10.1186/1471-2105-9-170)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/psat.png)
@@ -725,8 +732,9 @@ feasible.
 - [AGB assembly graph browser](https://github.com/almiheenko/AGB)
   [(pub)](https://doi.org/10.1093/bioinformatics/btz072)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/agb.jpeg)
-- [Bandage](https://github.com/rrwick/Bandage/) (See also BandageNG
-  https://github.com/asl/BandageNG)
+- [Bandage](https://github.com/rrwick/Bandage/) (BandageNG
+  https://github.com/asl/BandageNG is the maintained fork. `Bandage image`
+  renders a graph to PNG or SVG from the command line)
   [(pub)](https://doi.org/10.1093/bioinformatics/btv383)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/bandage.png)
 - [ctag](https://github.com/AbeelLab/ctag) (The AbeelLab/ctag repo was deleted.
@@ -743,7 +751,8 @@ feasible.
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/gfaidx_viz.png)
 - [gfalook](https://github.com/pangenome/gfalook) (See also odgi viz)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/gfalook.png)
-- [GfaViz](https://github.com/ggonnella/gfaviz)
+- [GfaViz](https://github.com/ggonnella/gfaviz) (`gfaviz --no-gui -o` renders a
+  graph to an image without the GUI)
   [(pub)](https://doi.org/10.1093/bioinformatics/bty1046)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/gfaviz.png)
 - [ggbandage](https://github.com/GMOD/ggbandage) (Draws genome graphs as ggplot2
@@ -775,6 +784,10 @@ feasible.
 - [PangyPlot](https://github.com/strug-hub/pangyplot)
   [(pub)](https://doi.org/10.1101/2025.10.31.684064)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pangyplot.png)
+- [Pantograph](https://help.pantograph.computomics.com/) (Commercial pangenome
+  graph browser from Computomics. Its graph view draws each haplotype as a row
+  over binned pangenome positions, with variant, metadata and BLAST tracks)
+  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pantograph.png)
 - [PG2 (PanGenoGrapher)](https://github.com/iVis-at-Bilkent/pangenographer) (Web
   tool for layout and visual analysis of pangenome graphs, with BLAST search
   over segments. Demo http://pg2.cs.bilkent.edu.tr)
@@ -786,8 +799,9 @@ feasible.
 - [pgv (graph tool)](https://w-gao.github.io/pgv/)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/pgv2.png)
 - [sequence tube map](https://github.com/vgteam/sequenceTubeMap) (See also
-  https://github.com/cmdcolin/pantubemap, a fork with modernizations)
-  [(pub)](https://doi.org/10.1093/bioinformatics/btz597)
+  https://github.com/cmdcolin/pantubemap, a fork with modernizations. The vg
+  toolkit itself also draws graphs statically, with `vg view -dp` (Graphviz dot)
+  and `vg viz` (SVG)) [(pub)](https://doi.org/10.1093/bioinformatics/btz597)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/sequence_tube_map.png)
 - [SGTK (scaffold graph toolkit)](https://olga24912.github.io/SGTK/)
   [(pub)](https://doi.org/10.1093/bioinformatics/bty956)
@@ -801,7 +815,8 @@ feasible.
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/sloppyygfa.png)
 - [strangepg](https://github.com/qwx9/strangepg)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/strangepg.png)
-- [VAG](https://github.com/lipingfangs/VAP)
+- [VAG](https://github.com/lipingfangs/VAP) (Now named VAP: shows short-read
+  alignments to a graph pangenome along paths through it)
   [(pub)](https://doi.org/10.1101/2023.01.20.524849)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/vag.jpg)
 - [VRPG](https://github.com/codeatcg/VRPG)
@@ -966,6 +981,7 @@ feasible.
 ## K-mer
 
 - [Panagram](https://github.com/kjenike/panagram)
+  [(pub)](https://doi.org/10.64898/2026.10.21.760756)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/panagram.png)
 
 ## Linear
@@ -1274,6 +1290,10 @@ feasible.
 
 ## Pangenome
 
+- [APAV](https://github.com/SJTU-CGM/APAV) (Detects presence/absence variation
+  across a pangenome and reports it in interactive web pages; plots come from
+  the companion R package APAVplot https://github.com/SJTU-CGM/APAVplot)
+  [(pub)](https://doi.org/10.1371/journal.pcbi.1013288)
 - [Chromatiblock](https://github.com/mjsull/chromatiblock)
   [(pub)](https://doi.org/10.21105/joss.02451)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/chromatiblock.png)
@@ -1297,6 +1317,12 @@ feasible.
 - [Panache](https://github.com/SouthGreenPlatform/panache)
   [(pub)](https://doi.org/10.1093/bioinformatics/btab688)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/panache.png)
+- [PanVA](https://github.com/PanBrowse/PanVA) (Visual analytics for variants in
+  the homology groups of a PanTools pangenome: a gene overview, and a locus view
+  of aligned sequences grouped by a dendrogram and metadata. Docs
+  https://panbrowse.github.io/PanVA/)
+  [(pub)](https://doi.org/10.1101/2025.06.23.661080)
+  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/panva.png)
 - [panX](http://pangenome.tuebingen.mpg.de/)
   [(pub)](https://doi.org/10.1093/nar/gkx977)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/panx.jpeg)

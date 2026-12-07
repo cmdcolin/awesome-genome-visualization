@@ -2364,13 +2364,14 @@
         "data:Genome graph",
         "task:Assembly QC",
         "platform:Desktop",
+        "platform:CLI",
         "stack:C++",
         "license:GPL-3.0"
       ],
       "name": "Bandage",
       "img": "bandage.png",
       "url": "https://github.com/rrwick/Bandage/",
-      "note": "See also BandageNG https://github.com/asl/BandageNG",
+      "note": "BandageNG https://github.com/asl/BandageNG is the maintained fork. `Bandage image` renders a graph to PNG or SVG from the command line",
       "pub": {
         "url": "https://academic.oup.com/bioinformatics/article/31/20/3350/196114",
         "doi": "10.1093/bioinformatics/btv383",
@@ -2524,7 +2525,7 @@
       "width": 1594,
       "height": 422,
       "github_stars": 232,
-      "note": "See also https://github.com/cmdcolin/pantubemap, a fork with modernizations"
+      "note": "See also https://github.com/cmdcolin/pantubemap, a fork with modernizations. The vg toolkit itself also draws graphs statically, with `vg view -dp` (Graphviz dot) and `vg viz` (SVG)"
     },
     {
       "tags": ["data:MSA", "ui:Terminal", "platform:CLI", "stack:Shell"],
@@ -5668,10 +5669,17 @@
         "year": 2018,
         "citations": 51
       },
-      "tags": ["data:Genome graph", "platform:Desktop", "stack:C++"],
+      "tags": [
+        "data:Genome graph",
+        "ui:Static",
+        "platform:Desktop",
+        "platform:CLI",
+        "stack:C++"
+      ],
       "width": 951,
       "height": 351,
-      "github_stars": 76
+      "github_stars": 76,
+      "note": "`gfaviz --no-gui -o` renders a graph to an image without the GUI"
     },
     {
       "name": "Nextclade",
@@ -6208,6 +6216,8 @@
         "data:Genome graph",
         "data:Pangenome",
         "field:Comparative genomics",
+        "platform:Desktop",
+        "platform:Web",
         "stack:Python",
         "license:MIT"
       ],
@@ -9114,6 +9124,8 @@
         "data:K-mer",
         "data:Pangenome",
         "field:Comparative genomics",
+        "platform:CLI",
+        "platform:Web",
         "stack:Python",
         "license:MIT"
       ],
@@ -9121,7 +9133,12 @@
       "img": "panagram.png",
       "width": 693,
       "height": 500,
-      "github_stars": 110
+      "github_stars": 110,
+      "pub": {
+        "doi": "10.64898/2026.10.21.760756",
+        "year": 2026,
+        "citations": 0
+      }
     },
     {
       "name": "VAG",
@@ -9133,7 +9150,10 @@
       "tags": [
         "data:Genome graph",
         "data:Pangenome",
+        "data:Read alignment",
         "field:Comparative genomics",
+        "platform:Desktop",
+        "platform:CLI",
         "stack:Python",
         "stack:JS"
       ],
@@ -9141,7 +9161,8 @@
       "github": "https://github.com/lipingfangs/VAP",
       "width": 1694,
       "height": 667,
-      "github_stars": 26
+      "github_stars": 26,
+      "note": "Now named VAP: shows short-read alignments to a graph pangenome along paths through it"
     },
     {
       "name": "ntSynt",
@@ -10229,8 +10250,7 @@
         "data:Pangenome",
         "data:Genome graph",
         "field:Comparative genomics",
-        "platform:Web",
-        "status:Deadlink"
+        "platform:Web"
       ],
       "url": "https://savanache.ird.fr",
       "note": "Indexes and views pangenome variation graphs; from the same group as Panache. Source https://forge.ird.fr/diade/savanache",
@@ -10685,6 +10705,86 @@
       "width": 1600,
       "height": 989,
       "github_stars": 2
+    },
+    {
+      "name": "Pantograph",
+      "url": "https://help.pantograph.computomics.com/",
+      "note": "Commercial pangenome graph browser from Computomics. Its graph view draws each haplotype as a row over binned pangenome positions, with variant, metadata and BLAST tracks",
+      "img": "pantograph.png",
+      "tags": [
+        "data:Genome graph",
+        "data:Pangenome",
+        "field:Plant",
+        "field:Comparative genomics",
+        "platform:Web",
+        "license:Commercial"
+      ],
+      "width": 1452,
+      "height": 840
+    },
+    {
+      "name": "PanVA",
+      "url": "https://github.com/PanBrowse/PanVA",
+      "note": "Visual analytics for variants in the homology groups of a PanTools pangenome: a gene overview, and a locus view of aligned sequences grouped by a dendrogram and metadata. Docs https://panbrowse.github.io/PanVA/",
+      "img": "panva.png",
+      "pub": {
+        "doi": "10.1101/2025.06.23.661080",
+        "year": 2025,
+        "citations": 0
+      },
+      "tags": [
+        "data:Pangenome",
+        "data:Small variant",
+        "data:MSA",
+        "field:Comparative genomics",
+        "platform:Web",
+        "stack:Vue",
+        "license:GPL-3.0"
+      ],
+      "width": 1600,
+      "height": 997
+    },
+    {
+      "name": "pangene",
+      "url": "https://github.com/lh3/pangene",
+      "note": "Builds a pangenome gene graph from miniprot alignments of one protein set to many genomes. Its viewer, served by gfatools gfa-server, draws each distinct gene order around chosen genes as a row with its haplotype count; public instance for 472 human assemblies at https://pangene.bioinweb.org",
+      "img": "pangene.png",
+      "pub": {
+        "doi": "10.48550/arXiv.2402.16185",
+        "year": 2024,
+        "citations": 0
+      },
+      "tags": [
+        "data:Gene order",
+        "data:Pangenome",
+        "data:Genome graph",
+        "field:Comparative genomics",
+        "platform:Web",
+        "platform:CLI",
+        "stack:C",
+        "stack:Go",
+        "license:MIT"
+      ],
+      "width": 1400,
+      "height": 800
+    },
+    {
+      "name": "APAV",
+      "url": "https://github.com/SJTU-CGM/APAV",
+      "note": "Detects presence/absence variation across a pangenome and reports it in interactive web pages; plots come from the companion R package APAVplot https://github.com/SJTU-CGM/APAVplot",
+      "pub": {
+        "doi": "10.1371/journal.pcbi.1013288",
+        "year": 2025,
+        "citations": 0
+      },
+      "tags": [
+        "data:Pangenome",
+        "view:Heatmap",
+        "field:Comparative genomics",
+        "platform:CLI",
+        "stack:Perl",
+        "stack:R"
+      ]
     }
   ]
 }
