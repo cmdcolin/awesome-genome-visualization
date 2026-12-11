@@ -10771,6 +10771,7 @@
     {
       "name": "APAV",
       "url": "https://github.com/SJTU-CGM/APAV",
+      "img": "apav.png",
       "note": "Detects presence/absence variation across a pangenome and reports it in interactive web pages; plots come from the companion R package APAVplot https://github.com/SJTU-CGM/APAVplot",
       "pub": {
         "doi": "10.1371/journal.pcbi.1013288",
@@ -10784,7 +10785,9 @@
         "platform:CLI",
         "stack:Perl",
         "stack:R"
-      ]
+      ],
+      "width": 1600,
+      "height": 1033
     }
   ]
 }
