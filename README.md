@@ -1294,6 +1294,7 @@ feasible.
   across a pangenome and reports it in interactive web pages; plots come from
   the companion R package APAVplot https://github.com/SJTU-CGM/APAVplot)
   [(pub)](https://doi.org/10.1371/journal.pcbi.1013288)
+  [(img)](https://cmdcolin.github.io/awesome-genome-visualization/apav.png)
 - [Chromatiblock](https://github.com/mjsull/chromatiblock)
   [(pub)](https://doi.org/10.21105/joss.02451)
   [(img)](https://cmdcolin.github.io/awesome-genome-visualization/chromatiblock.png)
