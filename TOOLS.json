@@ -4669,6 +4669,7 @@
         "data:Whole-genome alignment",
         "field:Comparative genomics",
         "ui:Static",
+        "platform:Library",
         "stack:R"
       ],
       "img": "mummerplot_ggplot2.png",
@@ -5478,6 +5479,7 @@
       "tags": [
         "view:Novel layout",
         "field:Comparative genomics",
+        "platform:Desktop",
         "status:Historical"
       ],
       "pub": {
@@ -5775,7 +5777,7 @@
     {
       "name": "udon",
       "img": "udon.png",
-      "tags": ["data:Read alignment", "stack:Rust"],
+      "tags": ["data:Read alignment", "platform:CLI", "stack:Rust"],
       "url": "https://github.com/ocxtal/udon",
       "note": "Uses an advanced data structure for pileup, so visually a basic example but likely just a small demo",
       "width": 652,
@@ -5826,6 +5828,7 @@
         "kind:Genome browser",
         "data:Signal track",
         "field:Population",
+        "platform:Web",
         "status:Deadlink"
       ],
       "pub": {
@@ -6516,6 +6519,7 @@
         "data:MSA",
         "data:Phylogeny",
         "field:Evolution",
+        "platform:Library",
         "stack:JS",
         "license:Apache-2.0"
       ],
@@ -6635,7 +6639,13 @@
         "year": 2017,
         "citations": 28
       },
-      "tags": ["data:Hi-C", "view:Heatmap", "stack:Python", "license:GPL-3.0"],
+      "tags": [
+        "data:Hi-C",
+        "view:Heatmap",
+        "platform:CLI",
+        "stack:Python",
+        "license:GPL-3.0"
+      ],
       "width": 576,
       "height": 309,
       "github_stars": 23
@@ -6721,6 +6731,7 @@
         "data:MSA",
         "data:Phylogeny",
         "field:Evolution",
+        "platform:Library",
         "stack:Python",
         "license:GPL-3.0"
       ],
@@ -6907,7 +6918,7 @@
     {
       "name": "chromoMap",
       "img": "chromomap.png",
-      "tags": ["view:Ideogram", "stack:R"],
+      "tags": ["view:Ideogram", "platform:Library", "stack:R"],
       "pub": {
         "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-021-04556-z",
         "doi": "10.1186/s12859-021-04556-z",
@@ -7033,6 +7044,7 @@
         "view:Dotplot",
         "data:Synteny",
         "field:Comparative genomics",
+        "platform:CLI",
         "stack:Perl",
         "stack:Java"
       ],
@@ -7051,6 +7063,7 @@
       "tags": [
         "data:Synteny",
         "field:Comparative genomics",
+        "platform:Web",
         "status:Deadlink",
         "status:Historical"
       ],
@@ -7212,6 +7225,7 @@
         "data:CNV",
         "data:ArrayCGH",
         "data:Read alignment",
+        "platform:Desktop",
         "stack:Java"
       ],
       "pub": {
@@ -7706,7 +7720,7 @@
         "year": 2006,
         "citations": 37
       },
-      "tags": ["field:Comparative genomics", "stack:Java"],
+      "tags": ["field:Comparative genomics", "platform:Desktop", "stack:Java"],
       "width": 640,
       "height": 253
     },
@@ -7868,7 +7882,12 @@
     {
       "name": "CrowsNest",
       "img": "crowsnest.png",
-      "tags": ["data:Synteny", "field:Plant", "field:Comparative genomics"],
+      "tags": [
+        "data:Synteny",
+        "field:Plant",
+        "field:Comparative genomics",
+        "platform:Web"
+      ],
       "url": "https://pgsb.helmholtz-muenchen.de/crowsnest/help.html",
       "pub": {
         "doi": "10.1007/978-1-4939-3167-5_8",
@@ -8086,6 +8105,7 @@
         "view:Circular",
         "data:Synteny",
         "field:Comparative genomics",
+        "platform:CLI",
         "stack:Python",
         "stack:R",
         "license:Apache-2.0"
@@ -8102,6 +8122,7 @@
         "data:Gene order",
         "view:Linear",
         "field:Comparative genomics",
+        "platform:CLI",
         "stack:Python",
         "stack:R",
         "license:GPL-3.0"
@@ -8165,6 +8186,7 @@
       "tags": [
         "data:SV",
         "data:Coverage",
+        "platform:CLI",
         "stack:Go",
         "stack:Python",
         "license:Apache-2.0"
@@ -8249,6 +8271,7 @@
         "data:Synteny",
         "view:Dotplot",
         "field:Comparative genomics",
+        "platform:Web",
         "stack:R",
         "stack:Shiny"
       ],
@@ -8336,6 +8359,7 @@
         "view:Lollipop",
         "task:Variant interpretation",
         "field:Human genetics",
+        "platform:Web",
         "stack:JS",
         "stack:D3",
         "stack:Vue",
@@ -8553,7 +8577,7 @@
       "name": "DrukBam",
       "img": "drukbam.png",
       "github": "https://github.com/StephanHolgerD/DrukBam",
-      "tags": ["data:Read alignment", "stack:Python"],
+      "tags": ["data:Read alignment", "platform:CLI", "stack:Python"],
       "width": 1270,
       "height": 742,
       "github_stars": 23
@@ -8562,7 +8586,13 @@
       "github": "https://github.com/matted/genome_coverage_plotter",
       "name": "genome_coverage_plotter",
       "img": "genome-coverage-plotter.png",
-      "tags": ["data:CNV", "data:Coverage", "stack:Python", "license:MIT"],
+      "tags": [
+        "data:CNV",
+        "data:Coverage",
+        "platform:CLI",
+        "stack:Python",
+        "license:MIT"
+      ],
       "github_stars": 5,
       "width": 1600,
       "height": 400
@@ -8628,6 +8658,7 @@
         "data:Local ancestry",
         "view:Ideogram",
         "field:Plant",
+        "platform:Web",
         "stack:JS",
         "license:GPL-3.0"
       ],
@@ -8672,6 +8703,7 @@
         "data:Multi-way synteny",
         "field:Comparative genomics",
         "ui:Static",
+        "platform:Library",
         "stack:R",
         "license:GPL-3.0"
       ],
@@ -8892,7 +8924,12 @@
     },
     {
       "name": "bamscope",
-      "tags": ["data:Read alignment", "stack:Kotlin", "license:MIT"],
+      "tags": [
+        "data:Read alignment",
+        "platform:CLI",
+        "stack:Kotlin",
+        "license:MIT"
+      ],
       "url": "https://github.com/jslfree080/bamscope",
       "img": "bamscope.png",
       "width": 1199,
@@ -9085,6 +9122,7 @@
       "tags": [
         "data:Genome graph",
         "task:Assembly QC",
+        "platform:Web",
         "stack:JS",
         "stack:C++"
       ],
@@ -9230,7 +9268,13 @@
     {
       "name": "SVhawkeye",
       "img": "svhawkeye.jpg",
-      "tags": ["data:SV", "data:Read alignment", "stack:Python", "stack:R"],
+      "tags": [
+        "data:SV",
+        "data:Read alignment",
+        "platform:Library",
+        "stack:Python",
+        "stack:R"
+      ],
       "url": "https://github.com/yywan0913/SVhawkeye",
       "pub": {
         "doi": "10.3389/fgene.2024.1352443",
@@ -9844,6 +9888,7 @@
         "view:Dotplot",
         "data:Whole-genome alignment",
         "field:Comparative genomics",
+        "platform:CLI",
         "stack:GNUplot"
       ],
       "url": "https://github.com/pangenome/paf2dot",
@@ -9858,6 +9903,7 @@
         "data:Multi-way synteny",
         "field:Comparative genomics",
         "ui:Static",
+        "platform:Library",
         "stack:R",
         "license:MIT"
       ],
@@ -10375,7 +10421,13 @@
     },
     {
       "name": "XVCF",
-      "tags": ["data:Small variant", "field:Cancer", "stack:R", "stack:Shiny"],
+      "tags": [
+        "data:Small variant",
+        "field:Cancer",
+        "platform:Web",
+        "stack:R",
+        "stack:Shiny"
+      ],
       "img": "xvcf.png",
       "url": "https://github.com/rashidma/XVCF",
       "note": "Shiny app for visualization and quality control of VCF and annotated somatic variant data",
