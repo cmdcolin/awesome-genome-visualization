@@ -5358,6 +5358,13 @@
       "github_stars": 59
     },
     {
+      "name": "CircleLedger Studio",
+      "url": "https://circleledger-studio.noisy-badge-8688.chatgpt.site/",
+      "github": "https://github.com/GenomicFlow/circle-ledger",
+      "tags": ["view:Circular", "platform:Web", "stack:JS", "stack:Rust"],
+      "note": "Early-stage browser-based viewer of supplied GenBank annotations with editable SVG export, annotation coverage and comparison. Fictional demo included; not a biological classifier. GitHub repository contains the separate fingerprinting CLI; no open-source license claimed."
+    },
+    {
       "name": "clinker",
       "tags": [
         "data:Gene order",
