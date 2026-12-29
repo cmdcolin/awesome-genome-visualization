@@ -88,6 +88,7 @@ export default function App() {
   const hideInactive = useAppStore(s => s.hideInactive)
   const setTags = useAppStore(s => s.setTags)
   const setQuery = useAppStore(s => s.setQuery)
+  const setHideInactive = useAppStore(s => s.setHideInactive)
   const [showAllTags, setShowAllTags] = useState(() => hasHiddenTags(tags))
 
   useEffect(() => {
@@ -148,6 +149,7 @@ export default function App() {
             onClick={() => {
               setTags([])
               setQuery('')
+              setHideInactive(false)
             }}
           >
             Clear filters

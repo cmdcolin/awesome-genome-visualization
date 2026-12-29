@@ -2833,8 +2833,7 @@
         "citations": 10302
       },
       "width": 310,
-      "height": 427,
-      "github_stars": 68
+      "height": 427
     },
     {
       "tags": ["view:Circular", "platform:Web", "stack:JS", "license:MIT"],
@@ -8831,16 +8830,18 @@
         "field:Evolution",
         "platform:Web",
         "stack:JS",
-        "stack:Python"
+        "stack:Python",
+        "license:GPL-3.0"
       ],
       "img": "taxonium.png",
       "url": "https://taxonium.org",
+      "github": "https://github.com/theosanderson/taxonium",
       "pub": {
         "doi": "10.7554/eLife.82392",
         "year": 2022,
         "citations": 82
       },
-      "github_stars": 86,
+      "github_stars": 135,
       "width": 1000,
       "height": 525
     },

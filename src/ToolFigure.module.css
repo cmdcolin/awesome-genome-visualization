@@ -1,6 +1,18 @@
 .figure {
-  cursor: pointer;
   margin: 0;
+}
+
+.button {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.button:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
 }
 
 .image {

@@ -47,6 +47,13 @@ and `status` tags show as a badge on the card. The "Hide dead or archived"
 toggle hides tools tagged `status:Deadlink`, `Unavailable`, `Archived` or
 `Historical`.
 
+## Links
+
+`url` is the homepage and `github` is the source repo. If the repo is the only
+link, `url` alone is enough: the website and star refresh find the repo in it.
+README.md shows `github` as a "code" link when it differs from `url`, and shows
+the inactive `status` tags in bold after the name.
+
 ## Notes
 
 A tool's `note` is plain text. Bare URLs become links and `code` in backticks

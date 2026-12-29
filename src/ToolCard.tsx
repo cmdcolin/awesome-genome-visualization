@@ -6,6 +6,7 @@ import TagLinks from './TagLinks'
 import Note from './Note'
 import { slug as toSlug } from './slug'
 import { doiUrl } from './doi'
+import { repoUrl } from './repo'
 import styles from './ToolCard.module.css'
 import { contentFacets, metaFacetLabels, splitTag } from './facets'
 
@@ -29,7 +30,6 @@ export default function ToolCard({ tool }: { tool: Tool }) {
     img,
     width,
     height,
-    github,
     twitter,
     github_stars,
     pub,
@@ -37,6 +37,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
     alt_url,
   } = tool
   const slug = toSlug(name)
+  const repo = repoUrl(tool)
   const contentTags = tags.filter(t =>
     contentFacets.includes(splitTag(t).facet),
   )
@@ -55,7 +56,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
               </span>
             ))}
         </h3>
-        {url !== undefined ? (
+        {url !== undefined && url.replace(/\/$/, '') !== repo ? (
           <p className={styles.text}>
             <Link href={url}>{ellipses(url)}</Link>
           </p>
@@ -104,11 +105,11 @@ export default function ToolCard({ tool }: { tool: Tool }) {
             Twitter: <Link href={twitter}>{twitter}</Link>
           </p>
         ) : null}
-        {github !== undefined ? (
+        {repo !== undefined ? (
           <p className={styles.metadata}>
             Github:{' '}
-            <Link href={github}>
-              {github.replace(/^https?:\/\/github\.com\/|\/$/g, '')}
+            <Link href={repo}>
+              {repo.replace(/^https?:\/\/github\.com\/|\/$/g, '')}
             </Link>
             {github_stars === undefined
               ? null

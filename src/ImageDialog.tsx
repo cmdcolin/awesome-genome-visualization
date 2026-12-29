@@ -2,9 +2,11 @@ import styles from './ImageDialog.module.css'
 
 export default function ImageDialog({
   img,
+  alt,
   onClose,
 }: {
   img: string
+  alt: string
   onClose: () => void
 }) {
   return (
@@ -15,10 +17,13 @@ export default function ImageDialog({
         }
       }}
       onClose={onClose}
+      onClick={event => {
+        event.currentTarget.close()
+      }}
       className={styles.dialog}
     >
       <div className={styles.container}>
-        <img src={img} className={styles.image} />
+        <img src={img} alt={alt} className={styles.image} />
       </div>
     </dialog>
   )

@@ -1,6 +1,6 @@
 import fs from 'fs'
 import { slug } from '../src/slug.ts'
-import { readTOOLS } from './util.ts'
+import { getOwnerRepo, readTOOLS } from './util.ts'
 
 const toolKeys = new Set([
   'name',
@@ -43,6 +43,12 @@ for (const tool of readTOOLS().tools) {
     if (!pubKeys.has(key)) {
       report(name, `unknown pub key "${key}"`)
     }
+  }
+  if (
+    tool.github_stars !== undefined &&
+    !getOwnerRepo(tool.github ?? tool.url ?? '')
+  ) {
+    report(name, 'github_stars without a GitHub repo in github or url')
   }
   if (pub && !pub.doi) {
     report(name, 'pub has no doi')
