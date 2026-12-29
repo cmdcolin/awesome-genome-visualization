@@ -19,16 +19,16 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "tsrs": "7.1.0-beta.tsrs5",
-    "typescript": "^6.0.3",
-    "vite": "^8.4.0"
+    "@vitejs/plugin-react": "^6.4.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "tsrs": "7.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }
