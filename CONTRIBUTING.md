@@ -24,7 +24,7 @@ Every tag is `facet:Value`. The facet list is closed; values are free-form.
 | `view`     | what the picture looks like | Dotplot, Circular, Ideogram, Sashimi                |
 | `field`    | research area               | Comparative genomics, Cancer, Plant, Human genetics |
 | `ui`       | how you interact            | Static (image or SVG output), Terminal              |
-| `license`  | terms of use                | Commercial, Academic                                |
+| `license`  | terms of use                | MIT, Commercial, Academic, Non-commercial           |
 | `status`   | whether it is alive         | Deadlink, Historical, Unavailable                   |
 | `with`     | what it plugs into          | JBrowse, HiGlass, UCSC                              |
 | `platform` | where it runs               | Web, Desktop, CLI, Portal, Mobile                   |
@@ -38,6 +38,10 @@ Every tag is `facet:Value`. The facet list is closed; values are free-form.
   `data:Synteny`, `data:Whole-genome alignment`, `data:Multi-way synteny`,
   `data:Pangenome` and `data:Gene order` all need it. List it after the specific
   tags, so the README files the tool under the specific one.
+- `license` is the SPDX id without `-only` or `-or-later`. Give a dual-licensed
+  tool one tag per license. `Academic` means academic or research use only,
+  `Non-commercial` means source is available but commercial use is not allowed.
+  Tag the license of the tool itself, which can differ from the repo default.
 - `src/tagRemap.json` maps the pre-prefix tag names to the current ones, so old
   `?tag=` links keep working.
 

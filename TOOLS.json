@@ -437,7 +437,8 @@
         "platform:Library",
         "platform:Web",
         "stack:R",
-        "stack:JS"
+        "stack:JS",
+        "license:BSL-1.0"
       ],
       "name": "msaR",
       "url": "https://github.com/zachcp/msaR",
@@ -619,7 +620,13 @@
     },
     {
       "name": "CNVkit",
-      "tags": ["data:CNV", "field:Cancer", "platform:CLI", "stack:Python"],
+      "tags": [
+        "data:CNV",
+        "field:Cancer",
+        "platform:CLI",
+        "stack:Python",
+        "license:Apache-2.0"
+      ],
       "img": "cnvkit.png",
       "url": "https://cnvkit.readthedocs.io/en/stable/plots.html",
       "github": "https://github.com/etal/cnvkit",
@@ -641,7 +648,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:C",
-        "stack:R"
+        "stack:R",
+        "license:Public domain"
       ],
       "name": "BAMScale",
       "img": "bamscale.png",
@@ -700,7 +708,8 @@
         "field:Cancer",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:Artistic-2.0"
       ],
       "name": "Chimeraviz",
       "img": "chimeraviz.png",
@@ -812,7 +821,8 @@
         "data:Protein",
         "ui:Static",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:GPL-2.0"
       ],
       "name": "FeatureViewer",
       "img": "featureviewer.png",
@@ -866,7 +876,13 @@
       "github_stars": 3
     },
     {
-      "tags": ["data:Gene structure", "ui:Static", "platform:CLI", "stack:C"],
+      "tags": [
+        "data:Gene structure",
+        "ui:Static",
+        "platform:CLI",
+        "stack:C",
+        "license:ISC"
+      ],
       "name": "GenomeTools",
       "img": "genometools.png",
       "github": "https://github.com/genometools/genometools",
@@ -947,7 +963,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:Artistic-2.0"
       ],
       "name": "ggbio",
       "url": "http://www.bioconductor.org/packages/2.11/bioc/vignettes/ggbio/inst/doc/ggbio.pdf",
@@ -971,7 +988,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:GPL-2.0"
       ],
       "name": "GGgenes",
       "img": "gggenes.png",
@@ -1013,7 +1031,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:Perl",
-        "status:Archived"
+        "status:Archived",
+        "license:MIT"
       ],
       "width": 1300,
       "height": 700,
@@ -1026,7 +1045,8 @@
         "data:CNV",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "name": "gtrellis",
       "github": "https://github.com/jokergoo/gtrellis",
@@ -1087,7 +1107,8 @@
         "view:Heatmap",
         "ui:Static",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:MIT"
       ],
       "name": "HiCPlotter",
       "img": "hicplotter.jpg",
@@ -1177,7 +1198,8 @@
         "field:Single cell",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "name": "Millefy",
       "img": "millefy.png",
@@ -1207,7 +1229,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:GPL-3.0"
       ],
       "img": "pauvre.png",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6991124/figure/fig-3/",
@@ -1263,7 +1286,13 @@
       "url": "https://oliviasabik.github.io/RACERweb/articles/IntroToRACER.html",
       "github": "https://github.com/oliviasabik/RACER",
       "img": "racer.png",
-      "tags": ["data:GWAS", "ui:Static", "platform:Library", "stack:R"],
+      "tags": [
+        "data:GWAS",
+        "ui:Static",
+        "platform:Library",
+        "stack:R",
+        "license:GPL-3.0"
+      ],
       "pub": {
         "doi": "10.1101/495366",
         "year": 2018,
@@ -1283,7 +1312,13 @@
         "citations": 0
       },
       "img": "repviz.png",
-      "tags": ["data:Signal track", "ui:Static", "platform:Library", "stack:R"],
+      "tags": [
+        "data:Signal track",
+        "ui:Static",
+        "platform:Library",
+        "stack:R",
+        "license:GPL-3.0"
+      ],
       "width": 1677,
       "height": 2482,
       "github_stars": 2
@@ -1441,7 +1476,8 @@
         "data:Hi-C",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0"
       ],
       "width": 589,
       "height": 247,
@@ -1511,7 +1547,8 @@
         "data:Insertion",
         "ui:Static",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:MIT"
       ],
       "img": "svviz2.png",
       "pub": {
@@ -1559,7 +1596,8 @@
         "data:Signal track",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0"
       ],
       "width": 1152,
       "height": 960,
@@ -1615,7 +1653,8 @@
         "data:Synteny",
         "field:Comparative genomics",
         "platform:Desktop",
-        "stack:Java"
+        "stack:Java",
+        "license:GPL-3.0"
       ],
       "name": "Artemis comparison tool (ACT)",
       "github": "https://github.com/sanger-pathogens/Artemis",
@@ -1677,7 +1716,9 @@
         "field:Plant",
         "field:Comparative genomics",
         "platform:Web",
-        "stack:Perl"
+        "stack:Perl",
+        "license:GPL-2.0",
+        "license:Artistic-2.0"
       ],
       "name": "CMap",
       "github": "https://github.com/gmod/cmap",
@@ -1803,7 +1844,8 @@
         "ui:Static",
         "platform:CLI",
         "platform:Desktop",
-        "stack:Python"
+        "stack:Python",
+        "license:GPL-3.0"
       ],
       "name": "EasyFig",
       "github": "https://github.com/mjsull/Easyfig",
@@ -1849,7 +1891,9 @@
         "data:Synteny",
         "field:Comparative genomics",
         "platform:Web",
-        "stack:Perl"
+        "stack:Perl",
+        "license:GPL-2.0",
+        "license:Artistic-2.0"
       ],
       "name": "GBrowse_syn",
       "github": "https://github.com/GMOD/GBrowse",
@@ -1935,7 +1979,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "name": "gggenomes",
       "url": "https://github.com/thackl/gggenomes",
@@ -2123,7 +2168,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:MIT"
       ],
       "name": "pafr",
       "img": "pafr.png",
@@ -2217,7 +2263,8 @@
         "field:Comparative genomics",
         "platform:Web",
         "stack:JS",
-        "stack:Python"
+        "stack:Python",
+        "license:Non-commercial"
       ],
       "img": "jax_synteny_browser.png",
       "name": "JAX Synteny browser",
@@ -2344,7 +2391,8 @@
         "data:Genome graph",
         "task:Assembly QC",
         "platform:Web",
-        "stack:Python"
+        "stack:Python",
+        "license:GPL-2.0"
       ],
       "name": "AGB assembly graph browser",
       "img": "agb.jpeg",
@@ -2673,7 +2721,13 @@
       "height": 446
     },
     {
-      "tags": ["data:Read alignment", "ui:Terminal", "platform:CLI", "stack:C"],
+      "tags": [
+        "data:Read alignment",
+        "ui:Terminal",
+        "platform:CLI",
+        "stack:C",
+        "license:MIT"
+      ],
       "name": "Samtools tview",
       "url": "http://www.htslib.org/",
       "github": "https://github.com/samtools/samtools",
@@ -2688,7 +2742,13 @@
       "github_stars": 1984
     },
     {
-      "tags": ["data:Coverage", "ui:Terminal", "platform:CLI", "stack:C"],
+      "tags": [
+        "data:Coverage",
+        "ui:Terminal",
+        "platform:CLI",
+        "stack:C",
+        "license:MIT"
+      ],
       "name": "Samtools coverage",
       "url": "http://www.htslib.org/",
       "github": "https://github.com/samtools/samtools",
@@ -2792,7 +2852,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:CLI",
-        "stack:Perl"
+        "stack:Perl",
+        "license:Artistic-2.0"
       ],
       "name": "Circleator",
       "github": "https://github.com/jonathancrabtree/Circleator",
@@ -2808,7 +2869,13 @@
       "github_stars": 47
     },
     {
-      "tags": ["view:Circular", "ui:Static", "platform:Library", "stack:R"],
+      "tags": [
+        "view:Circular",
+        "ui:Static",
+        "platform:Library",
+        "stack:R",
+        "license:MIT"
+      ],
       "name": "circlize",
       "img": "circlize.jpeg",
       "url": "https://github.com/jokergoo/circlize",
@@ -2997,7 +3064,8 @@
         "stack:Java",
         "stack:Groovy",
         "stack:JS",
-        "with:JBrowse"
+        "with:JBrowse",
+        "license:BSD-3-Clause"
       ],
       "img": "webapollo.jpg",
       "name": "Apollo aka WebApollo",
@@ -3072,7 +3140,9 @@
         "platform:Web",
         "stack:JS",
         "stack:D3",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0",
+        "license:GPL-3.0"
       ],
       "name": "D3GB",
       "github": "https://github.com/BioinfoUSAL/D3GB",
@@ -3210,7 +3280,8 @@
         "kind:Genome browser",
         "view:Linear",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:BSD-3-Clause"
       ],
       "name": "Genoverse",
       "url": "https://github.com/DECIPHER-genomics/Genoverse",
@@ -3298,7 +3369,8 @@
         "data:Read alignment",
         "task:Assembly QC",
         "platform:Desktop",
-        "stack:C++"
+        "stack:C++",
+        "license:Artistic-1.0"
       ],
       "name": "Hawkeye",
       "github": "https://github.com/peterhj/amos",
@@ -3328,7 +3400,12 @@
       "height": 1352
     },
     {
-      "tags": ["task:Assembly QC", "platform:Web", "stack:JS"],
+      "tags": [
+        "task:Assembly QC",
+        "platform:Web",
+        "stack:JS",
+        "license:GPL-2.0"
+      ],
       "name": "Icarus QUAST",
       "img": "icarus.png",
       "url": "http://quast.sourceforge.net/icarus.html",
@@ -3486,7 +3563,8 @@
         "data:Small variant",
         "platform:Web",
         "stack:Python",
-        "stack:JS"
+        "stack:JS",
+        "license:AGPL-3.0"
       ],
       "name": "Panoptes",
       "img": "panoptes.png",
@@ -3623,7 +3701,12 @@
       "height": 361
     },
     {
-      "tags": ["data:MSA", "platform:Web", "status:Deadlink"],
+      "tags": [
+        "data:MSA",
+        "platform:Web",
+        "status:Deadlink",
+        "license:Apache-2.0"
+      ],
       "name": "SNIPViz",
       "github": "https://github.com/yeastrc/snipviz",
       "pub": {
@@ -3891,7 +3974,8 @@
         "data:Read alignment",
         "platform:Desktop",
         "stack:Java",
-        "status:Archived"
+        "status:Archived",
+        "license:LGPL-2.1"
       ],
       "name": "Savant",
       "img": "savant.jpg",
@@ -3951,7 +4035,8 @@
         "view:Novel layout",
         "data:BLAST",
         "platform:Desktop",
-        "stack:Java"
+        "stack:Java",
+        "license:CDDL-1.0"
       ],
       "name": "Cylindrical alignment app",
       "github": "https://github.com/lesfoster/cylindrical-alignment-app",
@@ -4023,7 +4108,9 @@
         "kind:Genome browser",
         "platform:Web",
         "stack:Perl",
-        "status:Historical"
+        "status:Historical",
+        "license:GPL-2.0",
+        "license:Artistic-2.0"
       ],
       "name": "GBrowse 2",
       "github": "https://github.com/GMOD/GBrowse",
@@ -4143,7 +4230,9 @@
         "data:Signal track",
         "platform:Web",
         "platform:Desktop",
-        "stack:JS"
+        "stack:JS",
+        "license:LGPL-2.1",
+        "license:Artistic-2.0"
       ],
       "name": "JBrowse",
       "note": "See also JBrowse plugin registry https://gmod.github.io/jbrowse-registry. Runs on the web or as a desktop app using Electron",
@@ -4192,7 +4281,8 @@
         "data:Read alignment",
         "field:Comparative genomics",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:MIT"
       ],
       "name": "Kero-BROWSE",
       "img": "kerobrowse.png",
@@ -4287,7 +4377,8 @@
         "data:Small variant",
         "data:Expression",
         "platform:Web",
-        "platform:Portal"
+        "platform:Portal",
+        "license:Non-commercial"
       ],
       "img": "ucsc.jpg",
       "name": "UCSC genome browser",
@@ -4329,7 +4420,8 @@
         "field:Comparative genomics",
         "platform:Web",
         "stack:JS",
-        "stack:React"
+        "stack:React",
+        "license:Non-commercial"
       ],
       "name": "WashU epigenomics browser",
       "github": "https://github.com/lidaof/eg-react",
@@ -4633,7 +4725,8 @@
         "platform:Web",
         "platform:CLI",
         "stack:JS",
-        "stack:Python"
+        "stack:Python",
+        "license:MIT"
       ],
       "name": "Mummer-idotplot",
       "url": "https://github.com/ryought/mummer-idotplot",
@@ -4790,7 +4883,8 @@
         "platform:Web",
         "stack:JS",
         "stack:R",
-        "stack:D3"
+        "stack:D3",
+        "license:Artistic-2.0"
       ],
       "name": "Epiviz",
       "img": "epiviz.png",
@@ -4876,7 +4970,8 @@
         "field:Epigenomics",
         "platform:Web",
         "stack:JS",
-        "with:HiGlass"
+        "with:HiGlass",
+        "license:Apache-2.0"
       ],
       "name": "Peax",
       "img": "peax.png",
@@ -4891,7 +4986,7 @@
       "github_stars": 69
     },
     {
-      "tags": ["view:Ideogram", "platform:Web", "stack:JS"],
+      "tags": ["view:Ideogram", "platform:Web", "stack:JS", "license:CC0-1.0"],
       "name": "eweitz Ideogram",
       "img": "eweitz_ideogram.png",
       "url": "https://github.com/eweitz/ideogram",
@@ -4904,7 +4999,8 @@
         "view:Ideogram",
         "field:Human genetics",
         "ui:Static",
-        "stack:SVG"
+        "stack:SVG",
+        "license:CC-BY-4.0"
       ],
       "name": "Ideogram",
       "img": "rcollins_ideogram.png",
@@ -4925,7 +5021,13 @@
       "github_stars": 13
     },
     {
-      "tags": ["view:Ideogram", "ui:Static", "platform:Library", "stack:R"],
+      "tags": [
+        "view:Ideogram",
+        "ui:Static",
+        "platform:Library",
+        "stack:R",
+        "license:Artistic-2.0"
+      ],
       "name": "karyoploteR",
       "img": "karyoploter.png",
       "url": "https://github.com/bernatgel/karyoploteR",
@@ -4967,7 +5069,12 @@
       "height": 306
     },
     {
-      "tags": ["view:Ideogram", "platform:Web", "platform:Portal"],
+      "tags": [
+        "view:Ideogram",
+        "platform:Web",
+        "platform:Portal",
+        "license:Non-commercial"
+      ],
       "name": "UCSC Genome Graphs",
       "img": "ucsc_genome_graph.png",
       "url": "http://genome.ucsc.edu/cgi-bin/hgGenome",
@@ -5128,7 +5235,8 @@
         "view:Lollipop",
         "data:SV",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:Academic"
       ],
       "name": "ProteinPaint",
       "img": "proteinpaint.png",
@@ -5151,7 +5259,8 @@
         "view:Lollipop",
         "data:SV",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:Academic"
       ],
       "name": "GenomePaint",
       "img": "genomepaint.png",
@@ -5169,7 +5278,12 @@
       "github_stars": 59
     },
     {
-      "tags": ["data:Protein", "platform:Web", "stack:JS"],
+      "tags": [
+        "data:Protein",
+        "platform:Web",
+        "stack:JS",
+        "license:BSD-4-Clause"
+      ],
       "name": "pViz",
       "img": "pviz.jpg",
       "url": "https://github.com/Genentech/pviz",
@@ -5210,7 +5324,8 @@
         "field:Population",
         "data:Small variant",
         "platform:Web",
-        "stack:Julia"
+        "stack:Julia",
+        "license:MIT"
       ],
       "name": "VIVA",
       "img": "viva.png",
@@ -5383,7 +5498,13 @@
     },
     {
       "name": "PopSV",
-      "tags": ["field:Population", "data:SV", "platform:Library", "stack:R"],
+      "tags": [
+        "field:Population",
+        "data:SV",
+        "platform:Library",
+        "stack:R",
+        "license:GPL-2.0"
+      ],
       "url": "https://github.com/jmonlong/PopSV/blob/master/3-Visualization.md",
       "github": "https://github.com/jmonlong/PopSV",
       "pub": {
@@ -5532,7 +5653,9 @@
         "platform:CLI",
         "stack:Python",
         "stack:C",
-        "stack:Matplotlib"
+        "stack:Matplotlib",
+        "license:MIT",
+        "license:GPL-3.0"
       ],
       "url": "https://samtools.github.io/bcftools/howtos/roh-calling.html",
       "github": "https://github.com/samtools/bcftools",
@@ -5554,7 +5677,9 @@
         "platform:CLI",
         "stack:Python",
         "stack:C",
-        "stack:Matplotlib"
+        "stack:Matplotlib",
+        "license:MIT",
+        "license:GPL-3.0"
       ],
       "img": "bcftools_cnv.png",
       "github": "https://github.com/samtools/bcftools",
@@ -5675,7 +5800,8 @@
         "ui:Static",
         "platform:Desktop",
         "platform:CLI",
-        "stack:C++"
+        "stack:C++",
+        "license:ISC"
       ],
       "width": 951,
       "height": 351,
@@ -5713,7 +5839,8 @@
         "data:Coverage",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-3.0"
       ],
       "note": "image shows chromoqc output",
       "url": "https://knausb.github.io/vcfR_documentation/",
@@ -5760,7 +5887,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:Perl",
-        "stack:C++"
+        "stack:C++",
+        "license:Public domain"
       ],
       "pub": {
         "doi": "10.1093/bioinformatics/bty597",
@@ -5776,7 +5904,12 @@
     {
       "name": "udon",
       "img": "udon.png",
-      "tags": ["data:Read alignment", "platform:CLI", "stack:Rust"],
+      "tags": [
+        "data:Read alignment",
+        "platform:CLI",
+        "stack:Rust",
+        "license:MIT"
+      ],
       "url": "https://github.com/ocxtal/udon",
       "note": "Uses an advanced data structure for pileup, so visually a basic example but likely just a small demo",
       "width": 652,
@@ -5879,7 +6012,13 @@
       "name": "alignfigR",
       "img": "alignfigr.png",
       "url": "https://github.com/sjspielman/alignfigR",
-      "tags": ["data:MSA", "ui:Static", "platform:Library", "stack:R"],
+      "tags": [
+        "data:MSA",
+        "ui:Static",
+        "platform:Library",
+        "stack:R",
+        "license:GPL-2.0"
+      ],
       "width": 528,
       "height": 240,
       "note": "Archived from CRAN in 2022; install from GitHub",
@@ -5900,7 +6039,8 @@
         "data:CNV",
         "field:Cancer",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0"
       ],
       "width": 812,
       "height": 752,
@@ -5946,7 +6086,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:Perl",
-        "status:Limited code"
+        "status:Limited code",
+        "license:MIT"
       ],
       "width": 635,
       "height": 760,
@@ -6007,7 +6148,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:C++",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "url": "https://github.com/suhrig/arriba",
       "pub": {
@@ -6035,7 +6177,8 @@
         "field:Transcriptomics",
         "platform:CLI",
         "stack:Perl",
-        "stack:JS"
+        "stack:JS",
+        "license:BSD-3-Clause"
       ],
       "note": "Uses igv.js",
       "width": 1889,
@@ -6051,7 +6194,8 @@
         "data:Hi-C",
         "field:Cancer",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:Academic"
       ],
       "pub": {
         "doi": "10.1038/s41592-021-01164-w",
@@ -6296,7 +6440,8 @@
         "view:Sashimi",
         "field:Transcriptomics",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0"
       ],
       "pub": {
         "doi": "10.1016/j.celrep.2019.08.093",
@@ -6368,7 +6513,8 @@
         "data:Coverage",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "url": "https://github.com/PhanstielLab/plotgardener/",
       "pub": {
@@ -6461,7 +6607,8 @@
         "data:Read alignment",
         "ui:Static",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:Non-commercial"
       ],
       "width": 865,
       "height": 755,
@@ -6559,7 +6706,13 @@
         "year": 2019,
         "citations": 369
       },
-      "tags": ["data:SV", "field:Cancer", "platform:CLI", "stack:Python"],
+      "tags": [
+        "data:SV",
+        "field:Cancer",
+        "platform:CLI",
+        "stack:Python",
+        "license:Academic"
+      ],
       "width": 643,
       "height": 323,
       "github_stars": 165
@@ -6595,7 +6748,8 @@
         "ui:Static",
         "platform:CLI",
         "stack:C++",
-        "status:Archived"
+        "status:Archived",
+        "license:Non-commercial"
       ],
       "url": "https://github.com/Illumina/REViewer",
       "note": "See also GraphAlignmentViewer, similar look and from illumina also",
@@ -6623,7 +6777,8 @@
         "field:Epigenomics",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "width": 850,
       "height": 500,
@@ -6688,7 +6843,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:BSD-3-Clause"
       ],
       "img": "genespace.png",
       "pub": {
@@ -6749,7 +6905,8 @@
         "ui:Static",
         "platform:Library",
         "stack:ggplot2",
-        "stack:R"
+        "stack:R",
+        "license:Artistic-2.0"
       ],
       "img": "ggtree.png",
       "note": "see https://yulab-smu.top/treedata-book/chapter7.html?q=msa#msaplot for MSA example",
@@ -6902,7 +7059,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:MIT"
       ],
       "url": "https://github.com/Farre-lab/syntenyPlotteR",
       "pub": {
@@ -6939,7 +7097,9 @@
         "view:Linear",
         "field:Comparative genomics",
         "platform:Web",
-        "stack:JS"
+        "stack:JS",
+        "license:MIT",
+        "license:Apache-2.0"
       ],
       "github": "https://github.com/vollgerlab/SafFire",
       "url": "https://www.vollgerlab.com/SafFire/",
@@ -6961,7 +7121,8 @@
         "field:Comparative genomics",
         "field:Microbiology",
         "platform:Desktop",
-        "stack:C++"
+        "stack:C++",
+        "license:BSD-3-Clause"
       ],
       "pub": {
         "doi": "10.1186/s13059-014-0524-x",
@@ -7145,7 +7306,8 @@
         "data:Protein",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-3.0"
       ],
       "github_stars": 13,
       "width": 307,
@@ -7165,7 +7327,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:MIT"
       ],
       "github_stars": 35,
       "width": 1649,
@@ -7465,7 +7628,8 @@
         "field:Cancer",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "pub": {
         "doi": "10.1101/2022.02.07.479314",
@@ -7486,7 +7650,8 @@
         "data:Splicing",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "url": "https://github.com/dzhang32/ggtranscript",
       "pub": {
@@ -7773,7 +7938,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:BSD-3-Clause"
       ],
       "width": 700,
       "height": 866,
@@ -7872,7 +8038,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:Artistic-2.0"
       ],
       "width": 620,
       "height": 646,
@@ -8146,7 +8313,8 @@
         "view:Sequence logo",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:Artistic-2.0"
       ]
     },
     {
@@ -8203,7 +8371,8 @@
         "field:Single cell",
         "field:Epigenomics",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "url": "https://github.com/stuart-lab/signac/",
       "pub": {
@@ -8424,7 +8593,8 @@
         "data:Splicing",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "pub": {
         "doi": "10.1101/2022.09.01.503744",
@@ -8498,7 +8668,12 @@
     {
       "name": "ezcharts",
       "img": "ezcharts.png",
-      "tags": ["view:Ideogram", "platform:Library", "stack:Python"],
+      "tags": [
+        "view:Ideogram",
+        "platform:Library",
+        "stack:Python",
+        "license:BSD-4-Clause"
+      ],
       "github": "https://github.com/epi2me-labs/ezcharts",
       "width": 1141,
       "height": 569,
@@ -8534,7 +8709,8 @@
         "data:Hi-C",
         "task:Assembly QC",
         "platform:Desktop",
-        "stack:C++"
+        "stack:C++",
+        "license:MIT"
       ],
       "github": "https://github.com/sanger-tol/PretextView",
       "width": 1616,
@@ -8565,7 +8741,8 @@
         "view:Circular",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "github": "https://github.com/BradyAJohnston/plasmapR",
       "width": 2100,
@@ -8576,7 +8753,12 @@
       "name": "DrukBam",
       "img": "drukbam.png",
       "github": "https://github.com/StephanHolgerD/DrukBam",
-      "tags": ["data:Read alignment", "platform:CLI", "stack:Python"],
+      "tags": [
+        "data:Read alignment",
+        "platform:CLI",
+        "stack:Python",
+        "license:MIT"
+      ],
       "width": 1270,
       "height": 742,
       "github_stars": 23
@@ -8628,7 +8810,8 @@
         "platform:Library",
         "platform:CLI",
         "stack:Rust",
-        "status:Archived"
+        "status:Archived",
+        "license:MIT"
       ],
       "img": "pgrtk.png",
       "width": 1109,
@@ -8766,7 +8949,8 @@
         "data:SV",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:GPL-2.0"
       ],
       "url": "http://bioconductor.org/packages/release/bioc/html/OmicCircos.html",
       "img": "omiccircos.png",
@@ -8947,7 +9131,8 @@
         "data:Synteny",
         "field:Comparative genomics",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "width": 1152,
       "height": 1152,
@@ -9089,7 +9274,8 @@
         "data:Genome graph",
         "ui:Static",
         "platform:CLI",
-        "stack:Rust"
+        "stack:Rust",
+        "license:PacBio Software License"
       ],
       "pub": {
         "doi": "10.1101/2023.05.12.540470",
@@ -9125,7 +9311,8 @@
         "task:Assembly QC",
         "platform:Web",
         "stack:JS",
-        "stack:C++"
+        "stack:C++",
+        "license:GPL-2.0"
       ],
       "img": "sgtk.png",
       "url": "https://olga24912.github.io/SGTK/",
@@ -9232,7 +9419,8 @@
         "field:Comparative genomics",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "name": "geneviewer",
       "img": "geneviewer.png",
@@ -9611,7 +9799,8 @@
         "ui:Static",
         "platform:Library",
         "stack:ggplot2",
-        "stack:R"
+        "stack:R",
+        "license:LGPL-3.0"
       ],
       "note": "Includes locuszoom style plot",
       "github": "https://github.com/totajuliusd/topr/",
@@ -9752,7 +9941,8 @@
         "data:Breakend",
         "ui:Static",
         "platform:CLI",
-        "stack:Rust"
+        "stack:Rust",
+        "license:PacBio Software License"
       ],
       "url": "https://github.com/PacificBiosciences/SVTopo",
       "width": 4800,
@@ -9971,7 +10161,8 @@
         "data:Signal track",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:Artistic-2.0"
       ],
       "pub": {
         "doi": "10.1016/j.xinn.2025.100958",
@@ -10094,7 +10285,8 @@
       "tags": [
         "data:Multi-way synteny",
         "field:Comparative genomics",
-        "stack:JS"
+        "stack:JS",
+        "license:MIT"
       ],
       "width": 2080,
       "height": 703,
@@ -10111,7 +10303,8 @@
         "field:Comparative genomics",
         "field:Population",
         "stack:Python",
-        "stack:JS"
+        "stack:JS",
+        "license:GPL-3.0"
       ],
       "width": 1916,
       "height": 895,
@@ -10144,7 +10337,8 @@
         "data:GWAS",
         "ui:Static",
         "platform:Library",
-        "stack:R"
+        "stack:R",
+        "license:MIT"
       ],
       "img": "ggwas.png",
       "url": "https://bczech.github.io/ggwas/",
@@ -10225,7 +10419,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:GPL-3.0"
       ],
       "img": "ggbandage.png",
       "url": "https://github.com/GMOD/ggbandage",
@@ -10243,7 +10438,8 @@
         "ui:Static",
         "platform:Library",
         "stack:R",
-        "stack:ggplot2"
+        "stack:ggplot2",
+        "license:MIT"
       ],
       "img": "ggtubemap.png",
       "url": "https://github.com/GMOD/ggtubemap",
@@ -10427,7 +10623,8 @@
         "field:Cancer",
         "platform:Web",
         "stack:R",
-        "stack:Shiny"
+        "stack:Shiny",
+        "license:Non-commercial"
       ],
       "img": "xvcf.png",
       "url": "https://github.com/rashidma/XVCF",
@@ -10533,7 +10730,8 @@
         "view:Dotplot",
         "field:Comparative genomics",
         "platform:CLI",
-        "stack:Python"
+        "stack:Python",
+        "license:CECILL-2.1"
       ],
       "img": "hobrac.png",
       "url": "https://github.com/Genoscope-LBGB/hobrac",
@@ -10549,7 +10747,12 @@
     },
     {
       "name": "ProleTRact",
-      "tags": ["data:Repeat", "platform:Web", "stack:TypeScript"],
+      "tags": [
+        "data:Repeat",
+        "platform:Web",
+        "stack:TypeScript",
+        "license:Non-commercial"
+      ],
       "img": "proletract.png",
       "url": "https://github.com/Lionward/ProleTRact",
       "note": "Tandem repeat viewer that shows motif composition of alleles; companion to the TandemTwister genotyper. Demo https://lionward.github.io/ProleTRact/",
